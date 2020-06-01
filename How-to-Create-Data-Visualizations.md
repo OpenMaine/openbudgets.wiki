@@ -1,7 +1,7 @@
 # Tools Used:
 * [Datawrapper](https://app.datawrapper.de/): An open place to store, remix, and share data. Email em@openmaine.org to get added to the OpenMaine team so that we can collaborate
-* [GitHub] (https://github.com/OpenMaine/openbudgets): We will use GitHub for project management through the "Projects" board, and for storing data files.
-* [Google Sheets] (https://drive.google.com/drive): This will be used for taking data from PDF files and for using on Datawrapper. You'll need to get access to the OpenMaine Google Drive so we can all work from the same files.
+* [GitHub](https://github.com/OpenMaine/openbudgets): We will use GitHub for project management through the "Projects" board, and for storing data files.
+* [Google Sheets](https://drive.google.com/drive): This will be used for taking data from PDF files and for using on Datawrapper. You'll need to get access to the OpenMaine Google Drive so we can all work from the same files.
 
 # Find the Data
 Data will be in budget documents. And it's not easy to understand. To begin, as we are new in this process, only directly copy numbers and data from [this page](https://www.portlandmaine.gov/201/Budget-Financial-Documents).
