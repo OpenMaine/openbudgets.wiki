@@ -1,3 +1,7 @@
+# Project Status
+
+This project is in Discovery Phase. You can track project status on the [Project Tasks board](https://github.com/OpenMaine/openbudgets/projects/1).
+
 # Project Goal
 
 This is a project created with the goal of teaching people how to understand, contextualize, and advocate for a fair budget on a local level. It is an open source wiki with simple, plain language instructions on how the budget process works and where the city is in the process, with lightweight visualizations and contextual data of key budget areas for distribution on social media.  
