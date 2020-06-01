@@ -8,7 +8,7 @@ This is a project created with the goal of teaching people how to understand, co
 
 # How To Contribute
 
-We need many types of people to contribute to this project. 
+We need many types of people to contribute to this project. This section is still being developed.
 
 To begin, we have user experience surveys for the Discovery Phase (this is our current phase.) Please [complete](typeform) this survey. Once you've completed that survey, fill out our volunteer interest form. 
 
